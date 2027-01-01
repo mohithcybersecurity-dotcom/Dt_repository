@@ -22,9 +22,10 @@ This project was built with help from an AI assistant. This file explains what t
 
 ## How I checked the results
 
-- I tested the program with sample messages I wrote. Phishing-style messages were rated Medium or High, and normal messages were rated Low.
-- I compared the warning signs with examples from trusted security sources, such as the official guidance from my course materials.
-- I did not rely on the AI's explanations alone. Where something was unclear, I tested it before accepting it.
+- The AI tested the program with sample messages during development. Phishing-style samples were rated Medium or High, and normal samples were rated Low.
+- [ ] I tested the program myself with my own sample messages and recorded the results: [add your results]
+- [ ] I compared the warning signs with trusted sources, such as my course materials or an official security guide: [name the sources]
+- [ ] I tested at least one message that was not in the samples, and noted whether the result was correct: [add details]
 
 ## Limitations I noticed
 
